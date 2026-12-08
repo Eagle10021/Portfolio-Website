@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## [3.1.1] - 2026-12-08
+
+### Changed
+- **Legion Control** card: Legion Toolkit's features (laptop switches, sensors, automations, dashboard), detection of each Legion and its keyboard, and the Material 3 Expressive design.
+
+### Added
+- **Longarm** card: the Android app that controls my laptop and server.
+
 ## [3.1.0] - 2026-10-24
 
 ### Added
